@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Vagner MEI Contábil · proposta de site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a1222);--alt:light-dark(#f3f6fb,#121d33);--ink:light-dark(#13213d,#eef3fb);--mut:light-dark(#56627a,#a9b6cc);--navy:#12408a;--navy2:light-dark(#12408a,#9dbbf0);--gray:#f2b705;--line:light-dark(#dde5f1,#263552)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font:700 15px Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.b-navy{background:var(--navy);color:#fff}.b-line{border-color:var(--navy2);color:var(--navy2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.demo{background:#111;color:#fff;font-size:14px}
+.demo .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:9px}
+.demo a{background:#fff;color:#111;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:700;white-space:nowrap}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:none}.wm{display:flex;flex-direction:column;line-height:1}.wm b{font:800 19px Manrope,sans-serif;color:var(--navy2);white-space:nowrap}.wm small{font:700 10px Manrope,sans-serif;letter-spacing:.22em;color:var(--mut);margin-top:4px;white-space:nowrap}
+nav{display:flex;gap:22px;font:600 14px Manrope,sans-serif}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ink)}
+@media(max-width:900px){nav{display:none}}
+@media(max-width:430px){.h-cta{padding:0 12px;font-size:14px;min-height:42px}.wm b{font-size:16px}.wm small{font-size:8.5px;letter-spacing:.16em}.logo svg{width:36px;height:36px}}
+.hero{background:linear-gradient(180deg,var(--alt),var(--bg));padding:clamp(36px,6vw,84px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,60px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13px Manrope,sans-serif;color:var(--navy2);margin-bottom:16px}
+.eyebrow i{display:inline-block;width:26px;height:3px;background:var(--gray)}
+.hero h1{font-size:clamp(34px,4.8vw,54px)}
+.hero h1 em{font-style:normal;color:var(--navy2);background:linear-gradient(transparent 58%,rgba(242,183,5,.55) 58%)}
+.lead{font-size:18px;color:var(--mut);margin:18px 0 26px;max-width:33em}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px}
+.proof b{display:block;font:800 22px Manrope,sans-serif;color:var(--navy2);line-height:1.15}.proof span{font-size:14px;color:var(--mut)}
+.dash{background:var(--navy);border-radius:20px;padding:clamp(18px,2.6vw,28px);color:#fff;box-shadow:0 30px 60px -30px rgba(18,64,138,.5)}
+.dash .top{display:flex;justify-content:space-between;align-items:center;font:700 14px Manrope,sans-serif;margin-bottom:14px;gap:8px}
+.dash .top span{background:rgba(255,255,255,.12);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chk li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:12px 14px;animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+.chk i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#f2b705;color:#0c2a5c;font:800 15px Manrope,sans-serif;font-style:normal}
+.chk li.hl i{background:#fff;color:#12408a}
+.chk b{display:block;font:700 15px Manrope,sans-serif}.chk small{color:#c9d8f0;font-size:13px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.band{padding:clamp(48px,6vw,88px) 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-h h2{font-size:clamp(28px,3.6vw,40px);max-width:17em}.sec-h p{color:var(--mut);max-width:32em;margin:0}
+.kick{font:700 13px Manrope,sans-serif;color:light-dark(#9a6b00,#f2b705);display:block;margin-bottom:8px;letter-spacing:.02em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg);position:relative}
+.svc::before{content:"";position:absolute;left:22px;top:0;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--navy)}
+.svc:nth-child(even)::before{background:var(--gray)}
+.svc h3{font-size:19px;margin:12px 0 8px}.svc p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel-s{background:var(--alt)}
+.pwrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pwrap h2{font-size:clamp(28px,3.6vw,40px)}.pwrap p{color:var(--mut)}
+.board{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.6vw,24px)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 14px Manrope,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.steps{list-style:none;counter-reset:st;margin:0;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:st;display:flex;gap:14px;align-items:flex-start;background:var(--alt);border-radius:12px;padding:12px 14px}
+.steps li::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 14px Manrope,sans-serif}
+.steps b{display:block;font-family:Manrope,sans-serif}.steps span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.pwrap{grid-template-columns:minmax(0,1fr)}}
+.diag{background:var(--navy);color:#fff}
+.diag .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.diag h2{font-size:clamp(28px,3.8vw,42px);color:#fff}.diag p{color:#d6e2f5}
+.quiz{background:#fff;color:#13213d;border-radius:16px;padding:clamp(18px,3vw,28px)}
+.qn{font:700 13px Manrope,sans-serif;color:#56627a}
+.quiz h3{font-size:21px;margin:6px 0 16px}
+.ans{display:grid;gap:8px}
+.ans button{min-height:50px;text-align:left;padding:10px 16px;border-radius:10px;border:2px solid #dde5f1;background:#fff;font:500 16px Inter,sans-serif;color:#13213d;cursor:pointer}
+.ans button:hover{border-color:#12408a}
+.prog{height:6px;background:#dde5f1;border-radius:4px;margin-bottom:16px;overflow:hidden}.prog i{display:block;height:100%;background:#12408a;transition:width .3s}
+.res{display:none}.res.on{display:block}
+.res .lv{font:800 26px Manrope,sans-serif;color:#12408a}
+.res ul{padding-left:18px;margin:10px 0 18px}.res li{margin:4px 0}
+.again{background:none;border:0;color:#56627a;text-decoration:underline;cursor:pointer;font:500 14px Inter,sans-serif;margin-left:10px;min-height:44px}
+@media(max-width:860px){.diag .wrap{grid-template-columns:minmax(0,1fr)}}
+.ref .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ref h2{font-size:clamp(28px,3.6vw,40px)}
+.calc{border:1px solid var(--line);border-radius:16px;padding:clamp(18px,3vw,26px);background:var(--bg)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.seg button{min-height:44px;padding:0 14px;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:600 14px Manrope,sans-serif;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.yr{display:flex;justify-content:space-between;align-items:baseline}.yr output{font:800 38px Manrope,sans-serif;color:var(--navy2)}
+input[type=range]{width:100%;accent-color:#12408a;height:28px}
+.bar{display:flex;height:32px;border-radius:8px;overflow:hidden;background:var(--line);margin:12px 0 6px}
+.bar i{display:flex;align-items:center;justify-content:center;font:700 13px Manrope,sans-serif;color:#fff;font-style:normal;transition:width .45s;white-space:nowrap;overflow:hidden}
+.b1{background:#8fa3c4}.b2{background:var(--gray)}
+.bl{display:flex;justify-content:space-between;font-size:13px;color:var(--mut)}
+.note{background:var(--alt);border-radius:12px;padding:12px 16px;margin-top:12px;font-size:15px}.note ul{margin:6px 0 0;padding-left:18px}
+.src{font-size:12px;color:var(--mut);margin:10px 0 0}
+@media(max-width:860px){.ref .wrap{grid-template-columns:minmax(0,1fr)}}
+.about{background:var(--alt)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph{aspect-ratio:4/5;border-radius:18px;background:repeating-linear-gradient(135deg,var(--line) 0 12px,transparent 12px 24px),var(--bg);border:2px dashed var(--gray);display:grid;place-items:center;text-align:center;color:var(--mut);font:700 15px Manrope,sans-serif;padding:20px}
+.about h2{font-size:clamp(28px,3.6vw,40px)}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.creds div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.creds b{display:block;font-family:Manrope,sans-serif}.creds span{font-size:14px;color:var(--mut)}
+.peri{margin-top:16px;background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.peri b{font:800 18px Manrope,sans-serif;display:block}.peri span{color:#d6e2f5;font-size:15px}
+.b-white{background:#fff;color:#12408a}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:16/10}}
+@media(max-width:520px){.creds{grid-template-columns:minmax(0,1fr)}}
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px)}
+.contact h2{font-size:clamp(30px,4vw,44px);color:#fff}.contact p{color:#d6e2f5}
+.info{display:grid;gap:12px}
+.info div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px}
+.info b{display:block;font-family:Manrope,sans-serif}.info span{color:#d6e2f5;font-size:15px;overflow-wrap:anywhere}
+footer{background:#0c2a5c;color:#b9cbe8;font-size:14px;padding:20px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a35a;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);z-index:9}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class="demo"><div class="wrap"><span>Proposta de site novo para a <b>Vagner MEI Contábil</b>, preparada pela <b>BDM Consultoria</b>. Página de demonstração, ainda não publicada.</span><a href="https://wa.me/5511969535854?text=Oi%20Bruno%2C%20vi%20a%20proposta%20de%20site%20da%20Vagner%20MEI%20Cont%C3%A1bil." target="_blank" rel="noopener">Falar com a BDM</a></div></div>
+<header><div class="wrap">
+<a class="logo" href="#inicio" aria-label="Vagner MEI Contábil, início">
+<svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#12408a"/><text x="21" y="28" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="19" fill="#fff">V</text><rect x="9" y="32" width="24" height="3" rx="1.5" fill="#f2b705"/></svg>
+<span class="wm"><b>Vagner</b><small>MEI CONTÁBIL · GUAIANASES</small></span>
+</a>
+<nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#comecar">Por onde começar</a><a href="#diagnostico">Diagnóstico</a><a href="#reforma">Reforma tributária</a><a href="#contato">Contato</a></nav>
+<a class="btn b-navy h-cta" href="https://wa.me/5511949056188?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Vagner%20MEI%20Cont%C3%A1bil." target="_blank" rel="noopener">Fale conosco</a>
+</div></header>
+<section class="hero" id="inicio"><div class="wrap">
+<div>
+<span class="eyebrow"><i></i>Contador do MEI e da pequena empresa · Guaianases e zona leste</span>
+<h1>Seu MEI e sua empresa <em>em dia</em>, sem complicação</h1>
+<p class="lead">Abertura e regularização de MEI, declaração anual, passagem para microempresa, contabilidade no Simples Nacional e Imposto de Renda, com atendimento direto com o Vagner.</p>
+<div class="row"><a class="btn b-navy" href="https://wa.me/5511949056188?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Pedir proposta no WhatsApp</a><a class="btn b-line" href="#comecar">Por onde começar</a></div>
+<div class="proof"><div><b>Nota 5,0</b><span>64 avaliações no Google</span></div><div><b>Atendimento direto</b><span>com o Vagner</span></div><div><b>Zona leste de SP</b><span>presencial e pelo WhatsApp</span></div></div>
+</div>
+<div class="dash" aria-label="Checklist da empresa em dia">
+<div class="top">Seu MEI este mês<span>exemplo</span></div>
+<ul class="chk">
+<li style="animation-delay:.1s"><i>✓</i><div><b>DAS do MEI pago</b><small>guia de novembro · vence dia 20</small></div></li>
+<li style="animation-delay:.3s"><i>✓</i><div><b>Notas fiscais emitidas</b><small>18 notas no mês, todas conferidas</small></div></li>
+<li style="animation-delay:.5s"><i>✓</i><div><b>Faturamento acompanhado</b><small>aviso antes de chegar no limite do MEI</small></div></li>
+<li style="animation-delay:.7s" class="hl"><i>✓</i><div><b>Declaração anual agendada</b><small>entregue no prazo, sem multa</small></div></li>
+</ul>
+</div>
+</div></section>
+<section class="band" id="servicos"><div class="wrap">
+<div class="sec-h"><div><span class="kick">Serviços</span><h2>Do primeiro CNPJ à empresa que cresceu</h2></div><p>Atendimento para MEI, prestadores de serviço, comércio e pequenas empresas de Guaianases e da zona leste.</p></div>
+<div class="grid" id="svcs"></div>
+</div></section>
+<section class="band panel-s" id="comecar"><div class="wrap pwrap">
+<div><span class="kick">Por onde começar</span><h2>Qual é o seu momento?</h2>
+<p>Escolha a sua situação e veja como o Vagner resolve, passo a passo. No fim, é só chamar no WhatsApp.</p></div>
+<div class="board">
+<div class="tabs" role="tablist" aria-label="Situação" id="ptabs"></div>
+<ol class="steps" id="steps" aria-live="polite"></ol>
+<a class="btn b-navy" id="pwa" href="#" target="_blank" rel="noopener" style="margin-top:16px">Quero começar</a>
+</div>
+</div></section>
+<section class="band diag" id="diagnostico"><div class="wrap">
+<div><span class="kick" style="color:#ffd75e">Diagnóstico grátis</span><h2>Sua empresa pode estar pagando imposto demais?</h2>
+<p>Responda 4 perguntas rápidas. No fim, você vê os pontos de atenção e pode mandar o resultado direto para o nosso WhatsApp.</p></div>
+<div class="quiz" aria-live="polite">
+<div class="prog"><i id="pg"></i></div>
+<div id="qbox"><div class="qn" id="qn"></div><h3 id="qt"></h3><div class="ans" id="qa"></div></div>
+<div class="res" id="res"><div class="lv" id="rlv"></div><ul id="rl"></ul><a class="btn b-navy" id="rwa" href="#" target="_blank" rel="noopener">Enviar resultado no WhatsApp</a><button type="button" class="again" id="again">Refazer</button></div>
+</div>
+</div></section>
+<section class="band ref" id="reforma"><div class="wrap">
+<div><span class="kick">Reforma tributária</span><h2>O que muda na sua empresa de 2026 a 2033</h2>
+<p style="color:var(--mut)">A reforma troca PIS, Cofins, ICMS e ISS por CBS e IBS, aos poucos. Escolha o regime e o ano e veja em que etapa a sua empresa estará.</p>
+<p style="color:var(--mut)">Aqui você tem o resumo. Pelo WhatsApp, o Vagner analisa o caso da sua empresa.</p></div>
+<div class="calc">
+<div class="seg" role="group" aria-label="Regime"><button type="button" data-r="simples" aria-pressed="true">Simples</button><button type="button" data-r="presumido" aria-pressed="false">Presumido</button><button type="button" data-r="real" aria-pressed="false">Real</button></div>
+<div class="yr"><label for="ano" style="font-weight:600">Ano</label><output id="ao">2026</output></div>
+<input id="ano" type="range" min="2026" max="2033" value="2026">
+<div class="bar"><i class="b1" id="b1"></i><i class="b2" id="b2"></i></div>
+<div class="bl"><span>ICMS e ISS</span><span>IBS (novo)</span></div>
+<div class="note" id="nt"></div>
+<p class="src">Cronograma da EC 132/2023 e da LC 214/2025. As alíquotas definitivas de IBS e CBS ainda não foram fixadas.</p>
+</div>
+</div></section>
+<section class="band about" id="sobre"><div class="wrap">
+<div class="ph">Foto do Vagner<br>atendendo</div>
+<div><span class="kick">Sobre</span><h2>O contador do MEI na zona leste</h2>
+<p style="color:var(--mut)">O Vagner atende MEIs e pequenas empresas de Guaianases e da zona leste de São Paulo. Quem já foi atendido conta no Google: são 64 avaliações, com nota média 5,0. Aqui você fala direto com ele, pelo WhatsApp ou com hora marcada.</p>
+<div class="creds">
+<div><b>Especialista em MEI</b><span>abertura, guias, declaração e regularização</span></div>
+<div><b>Nota 5,0 no Google</b><span>64 avaliações de clientes atendidos</span></div>
+<div><b>Tudo pelo WhatsApp</b><span>documentos, guias e dúvidas no seu celular</span></div>
+<div><b>Aviso antes do prazo</b><span>DAS e declaração sem atraso</span></div>
+</div>
+<div class="peri"><div><b>Imposto de Renda 2027</b><span>Declaração de pessoa física para você e sua família. Reserve seu horário antes do prazo.</span></div><a class="btn b-white" target="_blank" rel="noopener" href="https://wa.me/5511949056188?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20fazer%20meu%20Imposto%20de%20Renda.">Reservar meu IR</a></div>
+</div>
+</div></section>
+<section class="band contact" id="contato"><div class="wrap">
+<div><h2>Vamos conversar sobre a sua empresa</h2>
+<p>Conte o que você faz e o que está preocupando. O Vagner responde pelo WhatsApp no horário comercial.</p>
+<div class="row" style="margin-top:22px"><a class="btn b-white" href="https://wa.me/5511949056188?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Vagner%20MEI%20Cont%C3%A1bil." target="_blank" rel="noopener">WhatsApp (11) 94905-6188</a></div></div>
+<div class="info">
+<div><b>Onde atende</b><span>Guaianases e zona leste de São Paulo · com hora marcada e pelo WhatsApp</span></div>
+<div><b>Atendimento</b><span>Segunda a sexta, das 9h às 18h</span></div>
+<div><b>E-mail</b><span>contato@vagnermeicontabil.com.br</span></div>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Vagner MEI Contábil · Guaianases, São Paulo</span><span>Proposta de site · BDM Consultoria</span></div></footer>
+<a class="float" href="https://wa.me/5511949056188?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Vagner%20MEI%20Cont%C3%A1bil." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3-.1.5.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .8-.3 1.5z"/></svg></a>
+<script>
+{
+const WA='5511949056188';
+const svcs=[
+['Abrir MEI','CNPJ, atividade certa e inscrição na prefeitura, prontos para emitir nota.','M12 4v16M4 12h16'],
+['Regularizar MEI','DAS atrasado, declaração em aberto ou CNPJ cancelado: a gente organiza e parcela.','M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z'],
+['Declaração anual do MEI','A DASN-SIMEI entregue no prazo, sem multa e sem dor de cabeça.','M6 3h9l4 4v14H6zM14 3v5h5'],
+['De MEI para microempresa','Quando o faturamento passa do limite, a mudança é feita do jeito certo.','M4 19h16M7 16V9M12 16V5M17 16v-4'],
+['Contabilidade no Simples','Impostos, notas fiscais, folha e obrigações da microempresa em dia.','M5 5h14v14H5zM9 9h6M9 13h6M9 17h3'],
+['Imposto de Renda','Declaração de pessoa física para você e para a sua família.','M8 8a4 4 0 1 0 8 0a4 4 0 1 0-8 0M4 21c0-4 4-6 8-6s8 2 8 6']
+];
+document.getElementById('svcs').innerHTML=svcs.map(([t,d,p])=>`<article class="svc"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#12408a" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x=".5" y=".5" width="23" height="23" rx="6" fill="#e8eef9" stroke="none"/><path d="${p}" transform="translate(3.6 3.6) scale(.7)"/></svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+const P={
+ abrir:['Abrir meu MEI',[['Conversa rápida','Entendemos o que você faz e escolhemos a atividade certa.'],['Documentos','Você manda RG, CPF e endereço pelo WhatsApp.'],['CNPJ na hora','Abrimos o MEI e a inscrição na prefeitura.'],['Pronto para vender','Você já sai emitindo nota e sabendo quanto paga por mês.']],'Olá, quero abrir meu MEI.'],
+ pend:['MEI com pendência',[['Consulta','Vemos quais guias e declarações estão em aberto.'],['Valor real','Você sabe exatamente quanto deve, com multa e juros.'],['Parcelamento','Parcelamos o que for possível, no valor que cabe no bolso.'],['Em dia de novo','CNPJ regular para emitir nota, pedir empréstimo e se aposentar.']],'Olá, meu MEI está com pendência.'],
+ sair:['Sair do MEI',[['Análise do faturamento','Vemos se você já passou ou vai passar do limite do MEI.'],['Novo enquadramento','Migramos para microempresa no Simples, sem multa surpresa.'],['Nota e impostos','Ajustamos a emissão de notas e as guias do novo regime.'],['Acompanhamento','Todo mês você sabe quanto pagou e quanto vai pagar.']],'Olá, sou MEI e acho que preciso mudar para microempresa.']
+};
+const pt=document.getElementById('ptabs'),stp=document.getElementById('steps'),pwa=document.getElementById('pwa');
+pt.innerHTML=Object.entries(P).map(([k,v],i)=>`<button type="button" role="tab" data-k="${k}" aria-selected="${i===0}">${v[0]}</button>`).join('');
+function pshow(k){const [n,list,msg]=P[k];pt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ stp.innerHTML=list.map(([t,d])=>`<li><div><b>${t}</b><span>${d}</span></div></li>`).join('');
+ pwa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg+' Vim pelo site do Vagner.')}
+pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pshow(b.dataset.k)});pshow('abrir');
+const Q=[
+['Há quanto tempo o regime tributário da sua empresa não é revisado?',[['Foi revisado neste ano',0],['Há mais de um ano',2],['Nunca foi revisado',3]]],
+['Os impostos da empresa estão em dia?',[['Tudo em dia',0],['Tenho algum parcelamento',1],['Tenho impostos atrasados',3]]],
+['Você recebe relatório com lucro e caixa todo mês?',[['Sim, e uso para decidir',0],['Recebo, mas não entendo',1],['Não recebo',2]]],
+['Sua empresa já se preparou para a reforma tributária?',[['Já conversei com o contador',0],['Ainda não sei o que muda',2],['Nem sabia que me afeta',3]]]
+];
+const tips=['Revisar o regime tributário pode reduzir o imposto que a empresa paga.','Impostos atrasados viram multa e juros: dá para regularizar e parcelar.','Saber todo mês quanto entrou e quanto foi de imposto evita decisões no escuro.','A reforma muda preços, notas e créditos a partir de 2027: vale se preparar.'];
+let i=0,score=0,flags=[];
+const qn=document.getElementById('qn'),qt=document.getElementById('qt'),qa=document.getElementById('qa'),pg=document.getElementById('pg'),res=document.getElementById('res'),qbox=document.getElementById('qbox');
+function show(){
+ if(i>=Q.length){qbox.style.display='none';res.classList.add('on');pg.style.width='100%';
+  const lv=score>=7?'Atenção alta':score>=3?'Atenção média':'Empresa bem cuidada';
+  document.getElementById('rlv').textContent=lv;
+  const list=flags.length?flags.map(k=>tips[k]):['Continue revisando o regime uma vez por ano e acompanhe a reforma.'];
+  document.getElementById('rl').innerHTML=list.map(t=>`<li>${t}</li>`).join('');
+  document.getElementById('rwa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(`Olá, fiz o diagnóstico no site da Vagner MEI Contábil. Resultado: ${lv}.\n`+list.map(t=>'- '+t).join('\n')+'\nQuero conversar sobre a minha empresa.');
+  return}
+ qn.textContent=`Pergunta ${i+1} de ${Q.length}`;qt.textContent=Q[i][0];pg.style.width=(i/Q.length*100)+'%';
+ qa.innerHTML=Q[i][1].map(([t,v])=>`<button type="button" data-v="${v}">${t}</button>`).join('');
+}
+qa.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const v=+b.dataset.v;score+=v;if(v>=2||(i===1&&v>=1))flags.push(i);i++;show()});
+document.getElementById('again').onclick=()=>{i=0;score=0;flags=[];res.classList.remove('on');qbox.style.display='';show()};
+show();
+let reg='simples';const ano=document.getElementById('ano'),ao=document.getElementById('ao'),nt=document.getElementById('nt'),b1=document.getElementById('b1'),b2=document.getElementById('b2');
+const share=y=>y<=2028?0:y>=2033?100:(y-2028)*10;
+function info(y){const L=[];
+ if(y===2026){L.push('Ano de teste: CBS de 0,9% e IBS de 0,1% destacados na nota, com dispensa de recolhimento nas condições da lei.');if(reg==='simples')L.push('As alíquotas de teste não se aplicam ao Simples Nacional.')}
+ else if(y<=2028){L.push('PIS e Cofins acabam e a CBS passa a ser cobrada. IBS segue em teste e ICMS e ISS continuam.');if(reg==='simples')L.push('No Simples, a empresa segue no DAS e pode optar por recolher IBS e CBS por fora para gerar crédito ao cliente.')}
+ else if(y<=2032){L.push(`ICMS e ISS caem aos poucos: em ${y}, ${share(y)}% já foram trocados pelo IBS.`);L.push('A empresa convive com os dois sistemas ao mesmo tempo.')}
+ else L.push('Fim da transição: ICMS e ISS deixam de existir. Ficam IBS e CBS, além do Imposto Seletivo em produtos específicos.');
+ if(reg==='real'&&y>=2027)L.push('No Lucro Real, o crédito amplo sobre compras tende a ser o que mais muda o caixa.');
+ if(reg==='presumido'&&y>=2027)L.push('No Presumido, vale revisar preços e contratos: o imposto passa a ser calculado por fora do preço.');
+ return L}
+function draw(){const y=+ano.value,s=share(y);ao.textContent=y;b1.style.width=(100-s)+'%';b2.style.width=s+'%';b1.textContent=s<100?(100-s)+'%':'';b2.textContent=s>0?s+'%':'';nt.innerHTML=`<b>${y}</b><ul>${info(y).map(t=>`<li>${t}</li>`).join('')}</ul>`}
+ano.addEventListener('input',draw);
+document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{reg=b.dataset.r;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));draw()}));
+draw();
+}
+</script>
+</body></html>
