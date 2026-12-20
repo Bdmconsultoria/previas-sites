@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Araujo &amp; Reis Contabilidade · proposta de site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#080f1c);--alt:light-dark(#f3f6fb,#101b30);--ink:light-dark(#111c2e,#eef3fa);--mut:light-dark(#56627a,#a9b7cf);--navy:#1d3f72;--navy2:light-dark(#1d3f72,#9dbbe8);--gray:#e0ac3f;--line:light-dark(#dbe3ef,#24365a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;font-weight:800;line-height:1.08;text-wrap:balance;margin:0}
+a{color:inherit}.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font:700 15px Manrope,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #e0ac3f;outline-offset:3px}
+.b-navy{background:var(--navy);color:#fff}.b-line{border-color:var(--navy2);color:var(--navy2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.demo{background:#111;color:#fff;font-size:14px}
+.demo .wrap{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding-block:9px}
+.demo a{background:#fff;color:#111;border-radius:999px;padding:5px 14px;text-decoration:none;font-weight:700;white-space:nowrap}
+header{background:var(--bg);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{flex:none}.wm{display:flex;flex-direction:column;line-height:1}.wm b{font:800 19px Manrope,sans-serif;color:var(--navy2);white-space:nowrap}.wm small{font:700 10px Manrope,sans-serif;letter-spacing:.22em;color:var(--mut);margin-top:4px;white-space:nowrap}
+nav{display:flex;gap:22px;font:600 14px Manrope,sans-serif}nav a{text-decoration:none;color:var(--mut)}nav a:hover{color:var(--ink)}
+@media(max-width:900px){nav{display:none}}
+@media(max-width:430px){.h-cta{padding:0 12px;font-size:14px;min-height:42px}.wm b{font-size:16px}.wm small{font-size:8.5px;letter-spacing:.16em}.logo svg{width:36px;height:36px}}
+.hero{background:linear-gradient(180deg,var(--alt),var(--bg));padding:clamp(36px,6vw,84px) 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,4vw,60px);align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:700 13px Manrope,sans-serif;color:var(--navy2);margin-bottom:16px}
+.eyebrow i{display:inline-block;width:26px;height:3px;background:var(--gray)}
+.hero h1{font-size:clamp(34px,4.8vw,54px)}
+.hero h1 em{font-style:normal;color:var(--navy2);background:linear-gradient(transparent 58%,rgba(224,172,63,.6) 58%)}
+.lead{font-size:18px;color:var(--mut);margin:18px 0 26px;max-width:33em}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+.proof{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px}
+.proof b{display:block;font:800 22px Manrope,sans-serif;color:var(--navy2);line-height:1.15}.proof span{font-size:14px;color:var(--mut)}
+.dash{background:var(--navy);border-radius:20px;padding:clamp(18px,2.6vw,28px);color:#fff;box-shadow:0 30px 60px -30px rgba(29,63,114,.5)}
+.dash .top{display:flex;justify-content:space-between;align-items:center;font:700 14px Manrope,sans-serif;margin-bottom:14px;gap:8px}
+.dash .top span{background:rgba(255,255,255,.12);border-radius:999px;padding:3px 10px;font-size:12px;white-space:nowrap}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.chk li{display:flex;gap:12px;align-items:center;background:rgba(255,255,255,.08);border-radius:12px;padding:12px 14px;animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+.chk i{flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:#e0ac3f;color:#0f2850;font:800 15px Manrope,sans-serif;font-style:normal}
+.chk li.hl i{background:#fff;color:#1d3f72}
+.chk b{display:block;font:700 15px Manrope,sans-serif}.chk small{color:#c6d4ea;font-size:13px}
+@keyframes pop{from{opacity:0;transform:translateY(8px)}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.band{padding:clamp(48px,6vw,88px) 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-h h2{font-size:clamp(28px,3.6vw,40px);max-width:17em}.sec-h p{color:var(--mut);max-width:32em;margin:0}
+.kick{font:700 13px Manrope,sans-serif;color:light-dark(#9a6b00,#e0ac3f);display:block;margin-bottom:8px;letter-spacing:.02em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.svc{border:1px solid var(--line);border-radius:14px;padding:22px;background:var(--bg);position:relative}
+.svc::before{content:"";position:absolute;left:22px;top:0;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--navy)}
+.svc:nth-child(even)::before{background:var(--gray)}
+.svc h3{font-size:19px;margin:12px 0 8px}.svc p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.panel-s{background:var(--alt)}
+.pwrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.pwrap h2{font-size:clamp(28px,3.6vw,40px)}.pwrap p{color:var(--mut)}
+.board{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:clamp(16px,2.6vw,24px)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px}
+.tabs button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font:700 14px Manrope,sans-serif;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.steps{list-style:none;counter-reset:st;margin:0;padding:0;display:grid;gap:10px}
+.steps li{counter-increment:st;display:flex;gap:14px;align-items:flex-start;background:var(--alt);border-radius:12px;padding:12px 14px}
+.steps li::before{content:counter(st);flex:none;width:30px;height:30px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font:800 14px Manrope,sans-serif}
+.steps b{display:block;font-family:Manrope,sans-serif}.steps span{color:var(--mut);font-size:15px}
+@media(max-width:860px){.pwrap{grid-template-columns:minmax(0,1fr)}}
+.diag{background:var(--navy);color:#fff}
+.diag .wrap{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:start}
+.diag h2{font-size:clamp(28px,3.8vw,42px);color:#fff}.diag p{color:#d3dff0}
+.quiz{background:#fff;color:#111c2e;border-radius:16px;padding:clamp(18px,3vw,28px)}
+.qn{font:700 13px Manrope,sans-serif;color:#56627a}
+.quiz h3{font-size:21px;margin:6px 0 16px}
+.ans{display:grid;gap:8px}
+.ans button{min-height:50px;text-align:left;padding:10px 16px;border-radius:10px;border:2px solid #dbe3ef;background:#fff;font:500 16px Inter,sans-serif;color:#111c2e;cursor:pointer}
+.ans button:hover{border-color:#1d3f72}
+.prog{height:6px;background:#dbe3ef;border-radius:4px;margin-bottom:16px;overflow:hidden}.prog i{display:block;height:100%;background:#1d3f72;transition:width .3s}
+.res{display:none}.res.on{display:block}
+.res .lv{font:800 26px Manrope,sans-serif;color:#1d3f72}
+.res ul{padding-left:18px;margin:10px 0 18px}.res li{margin:4px 0}
+.wait{display:grid;gap:6px;background:#f3f6fb;border-radius:12px;padding:14px;margin:4px 0 14px}
+.wait b{font-family:Manrope,sans-serif}.wait label{font-size:13px;color:#56627a;margin-top:4px}
+.wait input,.wait select{min-height:44px;border:1.5px solid #dbe3ef;border-radius:8px;padding:0 12px;font:500 16px Inter,sans-serif;color:#111c2e;background:#fff}
+.again{background:none;border:0;color:#56627a;text-decoration:underline;cursor:pointer;font:500 14px Inter,sans-serif;margin-left:10px;min-height:44px}
+@media(max-width:860px){.diag .wrap{grid-template-columns:minmax(0,1fr)}}
+.about{background:var(--alt)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px);align-items:center}
+.ph{aspect-ratio:4/5;border-radius:18px;background:repeating-linear-gradient(135deg,var(--line) 0 12px,transparent 12px 24px),var(--bg);border:2px dashed var(--gray);display:grid;place-items:center;text-align:center;color:var(--mut);font:700 15px Manrope,sans-serif;padding:20px}
+.about h2{font-size:clamp(28px,3.6vw,40px)}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:20px}
+.creds div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.creds b{display:block;font-family:Manrope,sans-serif}.creds span{font-size:14px;color:var(--mut)}
+.peri{margin-top:16px;background:var(--navy);color:#fff;border-radius:14px;padding:18px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.peri b{font:800 18px Manrope,sans-serif;display:block}.peri span{color:#d3dff0;font-size:15px}
+.b-white{background:#fff;color:#1d3f72}
+@media(max-width:860px){.about .wrap{grid-template-columns:minmax(0,1fr)}.ph{aspect-ratio:16/10}}
+@media(max-width:520px){.creds{grid-template-columns:minmax(0,1fr)}}
+.contact{background:var(--navy);color:#fff}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,4vw,56px)}
+.contact h2{font-size:clamp(30px,4vw,44px);color:#fff}.contact p{color:#d3dff0}
+.info{display:grid;gap:12px}
+.info div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:14px 16px}
+.info b{display:block;font-family:Manrope,sans-serif}.info span{color:#d3dff0;font-size:15px;overflow-wrap:anywhere}
+footer{background:#0f2850;color:#b4c6e2;font-size:14px;padding:20px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.float{position:fixed;right:18px;bottom:18px;width:58px;height:58px;border-radius:50%;background:#25a35a;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.45);z-index:9}
+@media(max-width:860px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<div class="demo"><div class="wrap"><span>Proposta de site novo para a <b>Araujo &amp; Reis Contabilidade</b>, preparada pela <b>BDM Consultoria</b>. Página de demonstração, ainda não publicada.</span><a href="https://wa.me/5511969535854?text=Oi%20Bruno%2C%20vi%20a%20proposta%20de%20site%20da%20Araujo%20%26%20Reis." target="_blank" rel="noopener">Falar com a BDM</a></div></div>
+<header><div class="wrap">
+<a class="logo" href="#inicio" aria-label="Araujo &amp; Reis Contabilidade, início">
+<svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="11" fill="#1d3f72"/><text x="21" y="28" text-anchor="middle" font-family="Manrope,sans-serif" font-weight="800" font-size="15" fill="#fff">AR</text><rect x="9" y="32" width="24" height="3" rx="1.5" fill="#e0ac3f"/></svg>
+<span class="wm"><b>Araujo &amp; Reis</b><small>CONTABILIDADE · FERRAZ</small></span>
+</a>
+<nav aria-label="Seções"><a href="#servicos">Serviços</a><a href="#declarar">Preciso declarar?</a><a href="#comecar">Por onde começar</a><a href="#contato">Contato</a></nav>
+<a class="btn b-navy h-cta" href="https://wa.me/5511954816301?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Araujo%20%26%20Reis." target="_blank" rel="noopener">Fale conosco</a>
+</div></header>
+<section class="hero" id="inicio"><div class="wrap">
+<div>
+<span class="eyebrow"><i></i>Contabilidade e Imposto de Renda · Ferraz de Vasconcelos</span>
+<h1>Contabilidade que <em>responde rápido</em> e deixa sua empresa em dia</h1>
+<p class="lead">Abertura de empresa, contabilidade do Simples, departamento pessoal, MEI e Imposto de Renda. E já para 2027: descubra em 1 minuto se você precisa declarar o IR.</p>
+<div class="row"><a class="btn b-navy" href="https://wa.me/5511954816301?text=Ol%C3%A1%2C%20vim%20pelo%20site%20e%20quero%20uma%20proposta." target="_blank" rel="noopener">Falar no WhatsApp</a><a class="btn b-line" href="#declarar">Preciso declarar?</a></div>
+<div class="proof"><div><b>Nota 5,0</b><span>32 avaliações no Google</span></div><div><b>Resposta rápida</b><span>pelo WhatsApp</span></div><div><b>Ferraz, SP</b><span>presencial e online</span></div></div>
+</div>
+<div class="dash" aria-label="Checklist da empresa em dia">
+<div class="top">Sua empresa este mês<span>exemplo</span></div>
+<ul class="chk">
+<li style="animation-delay:.1s"><i>✓</i><div><b>Guias enviadas</b><small>DAS e FGTS no seu WhatsApp, antes do vencimento</small></div></li>
+<li style="animation-delay:.3s"><i>✓</i><div><b>Folha fechada</b><small>holerites, férias e pró-labore conferidos</small></div></li>
+<li style="animation-delay:.5s"><i>✓</i><div><b>Obrigações entregues</b><small>eSocial, Simples e balancete sem atraso</small></div></li>
+<li style="animation-delay:.7s" class="hl"><i>✓</i><div><b>IR dos sócios</b><small>declaração 2027 com horário reservado</small></div></li>
+</ul>
+</div>
+</div></section>
+<section class="band" id="servicos"><div class="wrap">
+<div class="sec-h"><div><span class="kick">Serviços</span><h2>Contabilidade completa para o pequeno negócio</h2></div><p>Atendimento para MEIs, prestadores de serviço, comércios e famílias de Ferraz de Vasconcelos e região.</p></div>
+<div class="grid" id="svcs"></div>
+</div></section>
+<section class="band panel-s" id="comecar"><div class="wrap pwrap">
+<div><span class="kick">Por onde começar</span><h2>Do CNPJ ao primeiro balanço</h2>
+<p>Escolha a sua situação e veja como resolvemos, passo a passo. No fim, é só chamar no WhatsApp.</p></div>
+<div class="board">
+<div class="tabs" role="tablist" aria-label="Situação" id="ptabs"></div>
+<ol class="steps" id="steps" aria-live="polite"></ol>
+<a class="btn b-navy" id="pwa" href="#" target="_blank" rel="noopener" style="margin-top:16px">Quero começar</a>
+</div>
+</div></section>
+<section class="band diag" id="declarar"><div class="wrap">
+<div><span class="kick" style="color:#f5d27a">Teste grátis · 1 minuto</span><h2>Preciso declarar o Imposto de Renda em 2027?</h2>
+<p>Responda 5 perguntas sobre o que aconteceu com você em 2026. No fim, você vê o resultado e pode reservar seu horário antes da correria de março.</p>
+<p style="font-size:14px">Valores de referência da declaração de 2026 (IN RFB 2.312/2026). Com a nova isenção do IR, a Receita publica os limites de 2027 no início do ano: o resultado é uma estimativa e a gente confirma no atendimento.</p></div>
+<div class="quiz" aria-live="polite">
+<div class="prog"><i id="pg"></i></div>
+<div id="qbox"><div class="qn" id="qn"></div><h3 id="qt"></h3><div class="ans" id="qa"></div></div>
+<div class="res" id="res"><div class="lv" id="rlv"></div><ul id="rl"></ul>
+<div class="wait"><b>Reserve seu horário do IR 2027</b><label for="wn">Seu nome</label><input id="wn" autocomplete="name" placeholder="Como podemos te chamar?"><label for="wq">Quantas declarações?</label><select id="wq"><option>Só a minha</option><option>A minha e a do cônjuge</option><option>Família (3 ou mais)</option></select></div>
+<a class="btn b-navy" id="rwa" href="#" target="_blank" rel="noopener">Reservar pelo WhatsApp</a><button type="button" class="again" id="again">Refazer</button></div>
+</div>
+</div></section>
+<section class="band about" id="sobre"><div class="wrap">
+<div class="ph">Foto do escritório<br>e da equipe</div>
+<div><span class="kick">Sobre</span><h2>A Araujo &amp; Reis, em Ferraz</h2>
+<p style="color:var(--mut)">Contabilidade para empresas e famílias do Jardim Anchieta e de Ferraz de Vasconcelos, com atendimento próximo e resposta rápida. Quem é cliente conta no Google: são 32 avaliações, com nota média 5,0.</p>
+<div class="creds">
+<div><b>Nota 5,0 no Google</b><span>32 avaliações de clientes</span></div>
+<div><b>Resposta rápida</b><span>dúvidas resolvidas pelo WhatsApp</span></div>
+<div><b>Tudo digital</b><span>guias, holerites e documentos no celular</span></div>
+<div><b>Empresa e sócios</b><span>contabilidade e IR no mesmo lugar</span></div>
+</div>
+<div class="peri"><div><b>Temporada IR 2027</b><span>Os horários de março e abril enchem rápido. Reserve o seu agora.</span></div><a class="btn b-white" href="#declarar">Fazer o teste e reservar</a></div>
+</div>
+</div></section>
+<section class="band contact" id="contato"><div class="wrap">
+<div><h2>Vamos colocar sua empresa em dia</h2>
+<p>Conte o seu caso: abrir empresa, trocar de contador, MEI ou Imposto de Renda. Respondemos pelo WhatsApp no horário comercial.</p>
+<div class="row" style="margin-top:22px"><a class="btn b-white" href="https://wa.me/5511954816301?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Araujo%20%26%20Reis." target="_blank" rel="noopener">WhatsApp (11) 95481-6301</a></div></div>
+<div class="info">
+<div><b>Endereço</b><span>R. Gilma, 200, sala 01 · Jardim Anchieta · Ferraz de Vasconcelos, SP</span></div>
+<div><b>Atendimento</b><span>Segunda a sexta, das 9h às 18h</span></div>
+<div><b>E-mail</b><span>contato@araujoereis.com.br</span></div>
+</div>
+</div></section>
+<footer><div class="wrap"><span>© 2026 Araujo &amp; Reis Contabilidade · Ferraz de Vasconcelos, SP</span><span>Proposta de site · BDM Consultoria</span></div></footer>
+<a class="float" href="https://wa.me/5511954816301?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Araujo%20%26%20Reis." target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.7 14.9L2 22l5.3-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.2.3-.1.5.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.4.2.5.3 0 .2 0 .8-.3 1.5z"/></svg></a>
+<script>
+{
+const WA='5511954816301';
+const svcs=[
+['Abertura de empresa','CNPJ, alvará e enquadramento no regime que paga menos imposto.','M12 4v16M4 12h16'],
+['Contabilidade no Simples','Guias, balancete e obrigações do mês entregues sem atraso.','M4 19h16M7 16V9M12 16V5M17 16v-4'],
+['Departamento pessoal','Folha, férias, 13º, eSocial e FGTS Digital da sua equipe.','M5 5h14v14H5zM9 9h6M9 13h6M9 17h3'],
+['MEI e saída do MEI','DAS, declaração anual e a mudança para ME quando passar do limite.','M3 11l9-7 9 7v9H3zM9 20v-6h6v6'],
+['Imposto de Renda','Pessoa física, declaração atrasada e malha fina, com recibo no celular.','M6 3h9l4 4v14H6zM14 3v5h5'],
+['Regularização','Empresa parada, CNPJ inapto ou contabilidade atrasada de volta em dia.','M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z']
+];
+document.getElementById('svcs').innerHTML=svcs.map(([t,d,p])=>`<article class="svc"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#1d3f72" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x=".5" y=".5" width="23" height="23" rx="6" fill="#e4ebf6" stroke="none"/><path d="${p}" transform="translate(3.6 3.6) scale(.7)"/></svg><h3>${t}</h3><p>${d}</p></article>`).join('');
+const P={
+ abrir:['Abrir minha empresa',[['Conversa inicial','Entendemos sua atividade e quanto pretende faturar.'],['Regime certo','Simulamos Simples, Presumido ou MEI e mostramos o que paga menos.'],['CNPJ e alvará','Cuidamos do registro na Junta, na Receita e na Prefeitura.'],['Primeiro mês','Você já começa com as guias e a nota fiscal configuradas.']],'Olá, quero abrir minha empresa.'],
+ mei:['Sair do MEI',[['Diagnóstico','Vemos se você passou ou vai passar do limite do MEI.'],['Plano da mudança','Calculamos o imposto como ME para não ter susto.'],['Desenquadramento','Fazemos a mudança na Receita no prazo certo.'],['Contabilidade em dia','Sua empresa segue no Simples com tudo regular.']],'Olá, preciso sair do MEI.'],
+ trocar:['Trocar de contador',[['Conversa','Você conta o que não está funcionando hoje.'],['Transferência','Pedimos os arquivos ao contador anterior por você.'],['Revisão','Conferimos guias e obrigações para não herdar pendência.'],['Rotina nova','Guias e relatórios chegam no seu WhatsApp todo mês.']],'Olá, quero trocar de contador.']
+};
+const pt=document.getElementById('ptabs'),stp=document.getElementById('steps'),pwa=document.getElementById('pwa');
+pt.innerHTML=Object.entries(P).map(([k,v],i)=>`<button type="button" role="tab" data-k="${k}" aria-selected="${i===0}">${v[0]}</button>`).join('');
+function pshow(k){const [n,list,msg]=P[k];pt.querySelectorAll('button').forEach(b=>b.setAttribute('aria-selected',b.dataset.k===k));
+ stp.innerHTML=list.map(([t,d])=>`<li><div><b>${t}</b><span>${d}</span></div></li>`).join('');
+ pwa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg+' Vim pelo site.')}
+pt.addEventListener('click',e=>{const b=e.target.closest('button');if(b)pshow(b.dataset.k)});pshow('abrir');
+const Q=[
+['Em 2026, você recebeu salário, aposentadoria, pensão, aluguel ou pró-labore que somam mais de R$ 35.584 no ano (cerca de R$ 2.965 por mês)?',[['Sim',1],['Não',0],['Não sei',1]],'renda'],
+['No fim de 2026, você tinha bens (casa, apartamento, terreno, carro) que somam mais de R$ 800 mil pelo valor de compra?',[['Sim',1],['Não',0]],'bens'],
+['Em 2026, você vendeu imóvel, carro ou outro bem com lucro, ou fez operações na bolsa?',[['Sim',1],['Não',0]],'venda'],
+['Recebeu FGTS, indenização, rendimento de poupança ou outros valores isentos que somam mais de R$ 200 mil?',[['Sim',1],['Não',0]],'isentos'],
+['Teve imposto descontado no salário ou nos serviços prestados em 2026?',[['Sim',1],['Não',0],['Não sei',1]],'retido']
+];
+let i=0,ans={};
+const qn=document.getElementById('qn'),qt=document.getElementById('qt'),qa=document.getElementById('qa'),pg=document.getElementById('pg'),res=document.getElementById('res'),qbox=document.getElementById('qbox');
+const rwa=document.getElementById('rwa'),wn=document.getElementById('wn'),wq=document.getElementById('wq');
+let resumo='';
+function link(){const nome=(wn.value||'').trim();
+ rwa.href='https://wa.me/'+WA+'?text='+encodeURIComponent(`Olá${nome?', sou '+nome:''}! Fiz o teste "Preciso declarar?" no site. Resultado: ${resumo}. Quero reservar horário para o IR 2027 (${wq.value.toLowerCase()}).`)}
+function show(){
+ if(i>=Q.length){qbox.style.display='none';res.classList.add('on');pg.style.width='100%';
+  const obrig=ans.renda||ans.bens||ans.venda||ans.isentos;
+  let lv,list;
+  if(obrig){lv='Você provavelmente precisa declarar';resumo='provavelmente preciso declarar';
+   list=[];if(ans.renda)list.push('Sua renda tributável deve passar do limite anual.');if(ans.bens)list.push('Seus bens passam de R$ 800 mil.');if(ans.venda)list.push('Venda com lucro ou bolsa obriga a declarar.');if(ans.isentos)list.push('Rendimentos isentos acima de R$ 200 mil.');
+   list.push('Quem é obrigado e não entrega no prazo paga multa: vale garantir seu horário.');}
+  else if(ans.retido){lv='Pode valer declarar para receber restituição';resumo='talvez não seja obrigado, mas posso ter restituição';list=['Mesmo sem obrigação, quem teve imposto descontado pode ter dinheiro a receber.','A gente confere se compensa declarar.']}
+  else{lv='Provavelmente você não precisa declarar';resumo='provavelmente não preciso declarar';list=['Pelas suas respostas, você não se encaixa nas regras de obrigatoriedade.','Na dúvida, a gente confere em 5 minutos pelo WhatsApp.']}
+  document.getElementById('rlv').textContent=lv;
+  document.getElementById('rl').innerHTML=list.map(t=>`<li>${t}</li>`).join('');
+  link();return}
+ qn.textContent=`Pergunta ${i+1} de ${Q.length}`;qt.textContent=Q[i][0];pg.style.width=(i/Q.length*100)+'%';
+ qa.innerHTML=Q[i][1].map(([t,v])=>`<button type="button" data-v="${v}">${t}</button>`).join('');
+}
+qa.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ans[Q[i][2]]=+b.dataset.v===1;i++;show()});
+wn.addEventListener('input',link);wq.addEventListener('change',link);
+document.getElementById('again').onclick=()=>{i=0;ans={};res.classList.remove('on');qbox.style.display='';show()};
+show();
+}
+</script>
+</body></html>
